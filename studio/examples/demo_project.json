@@ -1,0 +1,8 @@
+{"title":"Demo street talk","fps":24,"res":[1280,720],"samples":32,"captions":true,
+ "cast":{"Ray":{"avatar":"Male_Adult_08","voice":"am_michael"},"Mia":{"avatar":"Female_Adult_02","voice":"af_bella"}},
+ "scenes":[{"hdri":"urban_street_01","rot":0,
+  "lines":[
+   {"who":"Ray","text":"Hey Mia, did you know road lines have meaning?","emotion":"happy"},
+   {"who":"Mia","text":"Really? Tell me more!","emotion":"surprised"},
+   {"who":"Ray","text":"Yellow separates opposite traffic. White keeps lanes together.","emotion":"excited","react":{"Mia":"happy"}}
+  ]}]}
